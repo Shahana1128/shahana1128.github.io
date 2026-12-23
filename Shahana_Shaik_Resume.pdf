@@ -1,74 +1,314 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/Contents 8 0 R /MediaBox [ 0 0 612 792 ] /Parent 7 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Length 5873
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 8 Tf 9.6 TL ET
+.321569 .411765 .380392 rg
+BT 1 0 0 1 481.112 25 Tm (Professional resume  |  1) Tj T* ET
+q
+1 0 0 1 51 724 cm
+q
+.078431 .156863 .145098 rg
+BT 1 0 0 1 0 4 Tm /F2 23 Tf 27 TL (Shahana Shaik) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 707.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Senior React / Front-End Developer | NY/NJ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 691 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (shahanashaik1128@gmail.com) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 667 cm
+q
+.090196 .4 .329412 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 625.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 28 Tm /F1 9.5 Tf 12.5 TL (Senior front-end developer with 15+ years in software development across banking, retail, insurance and enterprise) Tj T* (platforms. React, Angular, TypeScript, UI architecture, web components, accessibility and technical leadership.) Tj T* (Experienced in performance optimization, API integration, code reviews and CI/CD delivery.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 601.5 cm
+q
+.090196 .4 .329412 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 547.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 40.5 Tm /F1 9.5 Tf 12.5 TL (Front end: React, Angular / AngularJS, JavaScript, TypeScript, HTML5, CSS3, Tailwind, Angular Material. Architecture:) Tj T* (Redux, NgRx, RxJS, micro-frontends, web components, Nx. Quality and delivery: WCAG, Jasmine, Karma, Azure) Tj T* (DevOps, Jenkins, Git, responsive design. APIs and visualization: Node.js, Express, REST, AWS Lambda, API Gateway,) Tj T* (D3.js, Chart.js, Highcharts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 523.5 cm
+q
+.090196 .4 .329412 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 505.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (UBS - Senior React Developer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 491 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Feb 2025 - Present* | STARS Trading Application) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 474.5 cm
+q
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 3 Tm /F1 9.5 Tf 12.5 TL (Promoted reusable custom web components and micro-frontend architecture for trading workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 460 cm
+q
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 3 Tm /F1 9.5 Tf 12.5 TL (Converted React class components to functional components with type safety.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 445.5 cm
+q
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 3 Tm /F1 9.5 Tf 12.5 TL (Created build/release pipelines for Azure App Services and reviewed code for ES6 and WCAG practices.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 427.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (TD Bank - Senior Front-End Developer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 413 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Oct 2024 - Feb 2025 | Financial Dashboard) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 396.5 cm
+q
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 3 Tm /F1 9.5 Tf 12.5 TL (Developed Angular 16+ financial dashboards, using D3.js, Chart.js and Highcharts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 382 cm
+q
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 3 Tm /F1 9.5 Tf 12.5 TL (Applied code splitting, lazy loading and change-detection techniques to improve performance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 355 cm
+q
+BT 1 0 0 1 0 15.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 15.5 Tm /F1 9.5 Tf 12.5 TL (Developed Node.js APIs, Jasmine tests and Karma CI; collaborated on Figma design systems and built Azure DevOps) Tj T* (pipelines.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 337 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Accenture - Senior Front-End Developer / Technical Lead) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 322.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Jun 2015 - Aug 2023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 293.5 cm
+q
+BT 1 0 0 1 0 15.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 15.5 Tm /F1 9.5 Tf 12.5 TL (Michigan Online Treasury: designed UI architecture, supported AngularJS-to-Angular modernization and led a) Tj T* (six-person UI team through estimation, coding, reviews, demos and deployments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 279 cm
+q
+BT 1 0 0 1 0 3 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 3 Tm /F1 9.5 Tf 12.5 TL (Connected Learning: developed Angular SPA components, routing and services, with Node.js/Express APIs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 252 cm
+q
+BT 1 0 0 1 0 15.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 15.5 Tm /F1 9.5 Tf 12.5 TL (Contributed to Digital Desk, Crowdsourcing, TechTime and enterprise retail/insurance applications; promoted web) Tj T* (components and responsive design.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 234 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (Infosys - Senior Software Developer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 219.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Jul 2011 - May 2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 190.5 cm
+q
+BT 1 0 0 1 0 15.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 15.5 Tm /F1 9.5 Tf 12.5 TL (Contributed to iOS retail POS and SAP retail execution applications, including offline capture/sync, defect resolution,) Tj T* (testing and memory-leak debugging.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 166.5 cm
+q
+.090196 .4 .329412 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 137.5 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.5 TL /F1 9.5 Tf 0 0 0 rg (Master) Tj (') Tj (s, Computer Science Engineering - Jawaharlal Nehru Technological University, 2011 Bachelor) Tj (') Tj (s, Electronics &) Tj T* (Computers Engineering - Jawaharlal Nehru Technological University, 2009) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51 121 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (*Dates as listed in October 2026 resume.) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 5 0 obj
 <<
-/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+/F1 6 0 R
+/F2 7 0 R
 >>
 endobj
 6 0 obj
 <<
-/Author (Shahana Shaik) /CreationDate (D:20261223110051-05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223110051-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Shahana Shaik | Senior Front-End Developer) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Count 1 /Kids [ 4 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2264
+/Author (Shahana Shaik)
+/CreationDate (D\07220261223110051\05505\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261223110051\05505\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Shahana Shaik \174 Senior Front\055End Developer)
+/Trapped /False
 >>
-stream
-Gau`TgN);n(4DgYfM@>[!?#1Q3A60(GfGc'$,VskWq4Yp#!1<eh3'Kkq=q%/8Uq\>-:KCJ726)6HL8o0C[[Q`/UVC+*CN:;AorK5PO6_58[`8W1qTU3ls4nNVbd&h:3kE2*P:.lPNCJ@\'l\ImBt``6ZT"FYfjGfSo*._d:q&\U9f[j:FtNOq30_U>"H*GM#J[*J"YK`1jcE-ro7;WFPE[qj2!^FZWc1VkLsGI[F]Egla9sqh@X(P4:QC]"\;]6lu]YKBE"@%=j./dipd$7(OTQK[CTDN5\ujpa6U@VqDL[f2M#o@YD1u?80gni$Sjc@/"+=YEtg:kP!AIj8\'MLj58/&2g+nd^3pX*.NDFA56SXnT2iftBE^t,Mq7,ndI"F0IL"Oo,+ZG\+")(6m8O3;E$s-3X-)jXhiA#Oj?MGU%Apnj,!,,fpc?*,"F+V^b7WCG0!H:WX[1V^C!2oD,[sZn1>=M)X.(:SB>ak>-q/1m5Dj^9!"C^eWIaqH/m005@TXCiEg]OnGid"L)R=1Ia@KH&IN(,"=*_ktK4`l&qgfG1:-MnrPJLF54NMQb)mnRF642-d`hKI6!s5WiR#=dO>6BUaf<GT`80MUR0%F.$edcor%.==SAIIl>rb*g@V+I,48:5$;87IrB\],'r?chk,O=[Ce;[-o[I6P;31d^`NjjpHV;9Q+_F>>L]UZ&-@oh^k3kNgl,^CII7IA>r;QIYsQ.nlKWB8_\Ce=[#hUDps62scB$Bf\r@VqKmC]0SgAGB!Y"fSFdW?fMW2,m=Z.)B:$r@[E`:?f]NB)R$%5Sj$qc8:Y8G_bsU5^*LPifqMho[\H*QP7.503;BFH<KW*RSt?m@%9l!uEeaoX\PKKQ%G)lF_+0W%-7c1$YRZst@MN+9&k1rTK[ON;<A%qnAluh.6')J8iF"_;B7Tg.Vcsq](Ta:Y8%?9AgVt;f23/3u9P3GNP?=phrD1tlWU74qQqf;FB(Y!&BR2f[%nF%3X`#X_74M]Q8liJ,mGW[n9mRuH3t\ZKoM-+h.knnUTgq"TJs:d4n'NZ`fjO*o9X4i?M?[c5676jbCJF#=Q.N3LgT:N\"'9*_g&LDVf.;h;?SgQI^Ma!<-;fplTd7r!RtmMc>\-KK7!unkQc8J]/IBip=m><#OcR[>g!hh$la5O"eR9)c;RN\3.tWkVT,dWn-+(nV5\CCdIW3,FW!pO1MCj*S0>O12Id86h-"kr8GqQtQ\`DsDMGl!&Lf;N_8WFB,9gk5#HkL+(-Ds;!_6^$%kSm$@a'@#<7]AeOoZd%]45]6&?a&&6-%/$KhcK.pUK9$(eiBRAmm-qQXU!ci!WP_m,"@&ObFhL%A+PAq73/nmn%<eCX.V"e?-_m98B[R[Moop.I'.QK*\"kGmGAV-\*(E+G=Er11+F8VR@3_7p3B;>;TOc>!63&0hHY$%5H*1S'`0-<VMms.aoq,(@-4J5[/F/HmIl!L3SE$%7D>A;ZEKb3^DeBTPU`N]9G86FImRhcONeGQ$6G47$#CC"\Ui72ANVF`d:/3&AREY%qh_g\LAIRQh:$+bJ3c1R?(nF$1#gH$oCFQrk?;(0kJWqI9cg(@D;Ccgq+;I7>6j6]h,d8G?g#:s5W;uRR-nIT)N5.;nQZTj7;e7T06S`n:Xd7([,%tAb`ZS7$kZ#Vj)T<"S-X*bgX/9Ck9^h8E"P`US4/[EAWj7J"QG8O^DeU\>\6@OJ3d&,b3:hoPHE]5ePjTSp><O7a+tA`"g\bmG]g:GEUK[PT+#$7p[C>H'Ln?nZ;G`DZ9ZaZ\_@g5^!#fp[.@Y&&KK,mR-31G#iVU^M+kB7XrbsmA?o@:,aX'RW%PiQLlOF>jj*`#?t6kl?e%r>$-JAB,N=_V8#,(1>FO8J\__$mEucnIB\m'.r9DPCh\mOU]77,dKN_Al+Q'H+&XYU%]ANJbW6,\m`4]MiQR4]ARIUTHl4ea16!e6D6,N:6Q6=CGlV3[<,>J84[/uo"D&d4P=JFAgcBHU;^Ya5"%TZS/"PJmk-AKu>4>P5a.pT(8L#(G,=!qoM8!ab(_$k\:=s1:YS"D1%#9hs%k`2A$(-F\U^A-+I(((+O#:0KD%Z!S/r8h2KE&>u%2[fdjLtWj?[EOP8R"WT(oYZGd^K")SgGTD1I:0l0K`2$b'I*0_Xs-^7h(J%/\G@SOXaY-.SC=pimk6E+5U7%t6=n-:0b!*a*2,]?mV!O#&_HL:b\LfHm3V:#aGAsudi8QZloqgA+LL3\b_>c_Qq6l;0C`7*K`~>endstream
 endobj
 xref
 0 9
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000514 00000 n 
-0000000582 00000 n 
-0000000891 00000 n 
-0000000950 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000331 00000 n 
+0000006256 00000 n 
+0000006297 00000 n 
+0000006404 00000 n 
+0000006516 00000 n 
 trailer
 <<
-/ID 
-[<77d0625442a4db47cb6563b0e89802f6><77d0625442a4db47cb6563b0e89802f6>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 6 0 R
-/Root 5 0 R
 /Size 9
+/Root 1 0 R
+/Info 8 0 R
+/ID [ <77d0625442a4db47cb6563b0e89802f6> <77d0625442a4db47cb6563b0e89802f6> ]
 >>
 startxref
-3305
+6867
 %%EOF
